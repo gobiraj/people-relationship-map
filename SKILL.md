@@ -12,6 +12,7 @@ metadata:
     requires:
       bins:
         - python3
+    homepage: https://github.com/gobiraj/people-relationship-map
 ---
 
 # People Relationship Map
